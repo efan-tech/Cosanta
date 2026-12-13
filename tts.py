@@ -64,7 +64,12 @@ class AndroidTTS(TextToSpeech):
         if s.android_tts_engine:
             cmd += ["-e", s.android_tts_engine]
         if s.android_tts_language:
-            cmd += ["-l", s.android_tts_language]
+            language_parts = s.android_tts_language.split("-", 1)
+
+            cmd += ["-l", language_parts[0]]
+
+            if len(language_parts) == 2:
+                cmd += ["-n", language_parts[1]]
         cmd += [
             "-p", str(s.android_tts_pitch),
             "-r", str(s.android_tts_rate),

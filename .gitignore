@@ -16,3 +16,26 @@ models/*
 voices/*
 !models/.gitkeep
 !voices/.gitkeep
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private Jarvis memory and databases
+data/jarvis_memory.json
+data/jarvis_longterm.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite
+data/*.sqlite3
+
+# Python runtime files
+__pycache__/
+*.py[cod]
+
+# Logs and temporary files
+logs/*
+*.log
+
+# Local backups
+*.tar.gz

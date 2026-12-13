@@ -100,7 +100,7 @@ class Settings:
     # compatible REST API directly with `requests`.
     llm_provider: str = "groq"
     groq_base_url: str = "https://api.groq.com/openai/v1"
-    groq_model: str = "llama-3.3-70b-versatile"
+    groq_model: str = "openai/gpt-oss-120b"
     llm_temperature: float = 0.7
     llm_max_tokens: int = 512
     llm_timeout: float = 30.0
@@ -120,8 +120,8 @@ class Settings:
     # no native build). "piper" keeps the old Piper engine for swap-back.
     tts_backend: str = "android"
     # Android TTS (termux-tts-speak) options:
-    android_tts_engine: str = ""          # "" = system default engine
-    android_tts_language: str = ""        # "" = system default (e.g. "en-US")
+    android_tts_engine: str = "com.google.android.tts"          # "" = system default engine
+    android_tts_language: str = "en-GB"        # "" = system default (e.g. "en-US")
     android_tts_pitch: float = 1.0
     android_tts_rate: float = 1.0
     android_tts_stream: str = "NOTIFICATION"  # Android audio stream
